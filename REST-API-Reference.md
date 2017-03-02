@@ -1,1 +1,1 @@
-This page will contain a list of REST API endpoints and expected request/response bodies
+**This page is incomplete and actively being worked on. Some endpoints may exist and not be documented here**
