@@ -1,1 +1,2 @@
-Welcome to the dev-fortress-server wiki!
+# Table of Contents
+[[REST API Reference]]
