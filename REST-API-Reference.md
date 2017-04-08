@@ -1,4 +1,4 @@
-# WARNING: This page is actively being worked on. This documentation is not guaranteed to be up to date.
+# WARNING: This page is in development
 
 ## Quick Links
 * [Authentication](#authentication)
